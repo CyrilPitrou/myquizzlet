@@ -117,7 +117,12 @@
       "id": "pxp0o7",
       "front": "entregar",
       "back": "remettre"
+    },
+    {
+      "id": "d27erx",
+      "front": "devolver",
+      "back": "rendre"
     }
   ],
-  "updatedAt": "2026-12-03T18:39:02.230Z"
+  "updatedAt": "2026-12-03T18:39:07.534Z"
 }
