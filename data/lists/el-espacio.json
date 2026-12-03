@@ -142,7 +142,12 @@
       "id": "eqcz54",
       "front": "corte, breve",
       "back": "court, bref"
+    },
+    {
+      "id": "g3jjvd",
+      "front": "el margen de la página",
+      "back": "la marge de la page"
     }
   ],
-  "updatedAt": "2026-12-03T18:30:34.977Z"
+  "updatedAt": "2026-12-03T18:30:54.856Z"
 }
