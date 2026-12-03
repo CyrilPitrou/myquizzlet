@@ -107,7 +107,17 @@
       "id": "prv5lk",
       "front": "encima de",
       "back": "au dessus de"
+    },
+    {
+      "id": "hp1l2v",
+      "front": "debajo de",
+      "back": "en dessous de"
+    },
+    {
+      "id": "fc6c3a",
+      "front": "el lugar, sitio",
+      "back": "l´endroit, le lieu"
     }
   ],
-  "updatedAt": "2026-12-03T18:25:11.831Z"
+  "updatedAt": "2026-12-03T18:29:52.176Z"
 }
