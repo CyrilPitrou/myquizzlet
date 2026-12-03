@@ -47,7 +47,12 @@
       "id": "aprs2g",
       "front": "acercar(se) a",
       "back": "s'approcher de"
+    },
+    {
+      "id": "6d5vn4",
+      "front": "alejar(se) de",
+      "back": "s'éloigner de"
     }
   ],
-  "updatedAt": "2026-12-03T18:21:38.784Z"
+  "updatedAt": "2026-12-03T18:21:52.040Z"
 }
