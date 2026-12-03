@@ -7,6 +7,12 @@
   "frontLang": null,
   "backLang": null,
   "createdAt": "2026-12-03",
-  "cards": [],
-  "updatedAt": "2026-12-03T18:34:21.473Z"
+  "cards": [
+    {
+      "id": "snngw0",
+      "front": "el contacto",
+      "back": "le contact"
+    }
+  ],
+  "updatedAt": "2026-12-03T18:34:40.982Z"
 }
