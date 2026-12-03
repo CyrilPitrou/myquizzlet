@@ -172,7 +172,17 @@
       "id": "o4lgrd",
       "front": "el círculo",
       "back": "le cercle"
+    },
+    {
+      "id": "wxldri",
+      "front": "redondo",
+      "back": "rond"
+    },
+    {
+      "id": "czqitp",
+      "front": "el cubo",
+      "back": "le cube"
     }
   ],
-  "updatedAt": "2026-12-03T18:32:29.551Z"
+  "updatedAt": "2026-12-03T18:32:45.124Z"
 }
