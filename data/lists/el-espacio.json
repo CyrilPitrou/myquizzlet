@@ -117,7 +117,17 @@
       "id": "fc6c3a",
       "front": "el lugar, sitio",
       "back": "l´endroit, le lieu"
+    },
+    {
+      "id": "yf3wiq",
+      "front": "largo",
+      "back": "long"
+    },
+    {
+      "id": "rkff04",
+      "front": "ancho",
+      "back": "large"
     }
   ],
-  "updatedAt": "2026-12-03T18:29:52.176Z"
+  "updatedAt": "2026-12-03T18:30:04.696Z"
 }
