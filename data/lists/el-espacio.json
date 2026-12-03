@@ -7,6 +7,12 @@
   "frontLang": null,
   "backLang": null,
   "createdAt": "2026-12-03",
-  "cards": [],
-  "updatedAt": "2026-12-03T18:18:51.338Z"
+  "cards": [
+    {
+      "id": "cstx01",
+      "front": "medir",
+      "back": "mesurer"
+    }
+  ],
+  "updatedAt": "2026-12-03T18:19:14.140Z"
 }
