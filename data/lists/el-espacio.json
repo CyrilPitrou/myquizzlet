@@ -12,7 +12,12 @@
       "id": "cstx01",
       "front": "medir",
       "back": "mesurer"
+    },
+    {
+      "id": "eshtln",
+      "front": "estar lejos de",
+      "back": "être loin de"
     }
   ],
-  "updatedAt": "2026-12-03T18:19:14.140Z"
+  "updatedAt": "2026-12-03T18:19:28.228Z"
 }
