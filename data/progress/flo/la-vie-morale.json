@@ -1,6 +1,6 @@
 {
   "listId": "la-vie-morale",
-  "updatedAt": "2026-12-05T17:39:17.446Z",
+  "updatedAt": "2026-12-05T17:39:34.183Z",
   "items": {
     "urv778:b2f": {
       "box": 2,
@@ -315,6 +315,14 @@
       "level": 1
     },
     "935pdy:b2f": {
+      "box": 2,
+      "due": "2026-12-08",
+      "seen": 2,
+      "lapses": 1,
+      "lastSeen": "2026-12-05T17:39:32.171Z",
+      "level": 1
+    },
+    "mk0a70:b2f": {
       "box": 1,
       "due": "2026-12-05",
       "seen": 0,
