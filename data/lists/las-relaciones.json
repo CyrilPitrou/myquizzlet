@@ -157,7 +157,17 @@
       "id": "g30qxi",
       "front": "asentir",
       "back": "acquiscer"
+    },
+    {
+      "id": "q5jai8",
+      "front": "tolerar",
+      "back": "tolérer"
+    },
+    {
+      "id": "t0t7la",
+      "front": "aceptar",
+      "back": "accepter de"
     }
   ],
-  "updatedAt": "2026-12-05T15:40:30.563Z"
+  "updatedAt": "2026-12-05T15:40:45.221Z"
 }
