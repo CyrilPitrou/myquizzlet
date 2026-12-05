@@ -152,7 +152,12 @@
       "id": "1j0cd3",
       "front": "aprobar",
       "back": "approuver"
+    },
+    {
+      "id": "g30qxi",
+      "front": "asentir",
+      "back": "acquiscer"
     }
   ],
-  "updatedAt": "2026-12-05T15:40:21.895Z"
+  "updatedAt": "2026-12-05T15:40:30.563Z"
 }
