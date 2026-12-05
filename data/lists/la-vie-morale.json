@@ -57,7 +57,27 @@
       "id": "c1efr1",
       "front": "la conciencia",
       "back": "la conscience"
+    },
+    {
+      "id": "kg34de",
+      "front": "el comportamiento",
+      "back": "le comportement"
+    },
+    {
+      "id": "t52yxd",
+      "front": "la actitud",
+      "back": "l'attitude"
+    },
+    {
+      "id": "6040pk",
+      "front": "el instinto",
+      "back": "l'intinct"
+    },
+    {
+      "id": "zt33gz",
+      "front": "la gloria",
+      "back": "la gloria"
     }
   ],
-  "updatedAt": "2026-12-05T16:59:57.480Z"
+  "updatedAt": "2026-12-05T17:00:51.525Z"
 }
