@@ -1,6 +1,6 @@
 {
   "listId": "el-espacio",
-  "updatedAt": "2026-12-05T17:14:22.340Z",
+  "updatedAt": "2026-12-05T17:16:14.172Z",
   "items": {
     "elbw0b:b2f": {
       "box": 2,
@@ -131,6 +131,110 @@
       "level": 1
     },
     "vhkp5j:b2f": {
+      "box": 2,
+      "due": "2026-12-08",
+      "seen": 1,
+      "lapses": 0,
+      "lastSeen": "2026-12-05T17:14:47.699Z",
+      "level": 1
+    },
+    "64dqm2:b2f": {
+      "box": 2,
+      "due": "2026-12-08",
+      "seen": 1,
+      "lapses": 0,
+      "lastSeen": "2026-12-05T17:14:52.148Z",
+      "level": 1
+    },
+    "eshtln:b2f": {
+      "box": 2,
+      "due": "2026-12-08",
+      "seen": 1,
+      "lapses": 0,
+      "lastSeen": "2026-12-05T17:14:56.887Z",
+      "level": 1
+    },
+    "prv5lk:b2f": {
+      "box": 2,
+      "due": "2026-12-08",
+      "seen": 1,
+      "lapses": 0,
+      "lastSeen": "2026-12-05T17:15:42.006Z",
+      "level": 1
+    },
+    "g3jjvd:b2f": {
+      "box": 2,
+      "due": "2026-12-08",
+      "seen": 1,
+      "lapses": 0,
+      "lastSeen": "2026-12-05T17:15:06.451Z",
+      "level": 1
+    },
+    "cstx01:b2f": {
+      "box": 2,
+      "due": "2026-12-08",
+      "seen": 1,
+      "lapses": 0,
+      "lastSeen": "2026-12-05T17:15:08.697Z",
+      "level": 1
+    },
+    "eqcz54:b2f": {
+      "box": 2,
+      "due": "2026-12-08",
+      "seen": 1,
+      "lapses": 0,
+      "lastSeen": "2026-12-05T17:15:31.856Z",
+      "level": 1
+    },
+    "hx3mk0:b2f": {
+      "box": 2,
+      "due": "2026-12-08",
+      "seen": 2,
+      "lapses": 1,
+      "lastSeen": "2026-12-05T17:15:59.088Z",
+      "level": 1
+    },
+    "o4lgrd:b2f": {
+      "box": 1,
+      "due": "2026-12-05",
+      "seen": 0,
+      "lapses": 0,
+      "lastSeen": null,
+      "level": 1
+    },
+    "8bvaug:b2f": {
+      "box": 1,
+      "due": "2026-12-05",
+      "seen": 0,
+      "lapses": 0,
+      "lastSeen": null,
+      "level": 1
+    },
+    "wxldri:b2f": {
+      "box": 1,
+      "due": "2026-12-05",
+      "seen": 0,
+      "lapses": 0,
+      "lastSeen": null,
+      "level": 1
+    },
+    "y1nllu:b2f": {
+      "box": 1,
+      "due": "2026-12-05",
+      "seen": 0,
+      "lapses": 0,
+      "lastSeen": null,
+      "level": 1
+    },
+    "aprs2g:b2f": {
+      "box": 1,
+      "due": "2026-12-05",
+      "seen": 0,
+      "lapses": 0,
+      "lastSeen": null,
+      "level": 1
+    },
+    "jin0td:b2f": {
       "box": 1,
       "due": "2026-12-05",
       "seen": 0,
