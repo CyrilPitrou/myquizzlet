@@ -7,6 +7,12 @@
   "frontLang": null,
   "backLang": null,
   "createdAt": "2026-12-05",
-  "cards": [],
-  "updatedAt": "2026-12-05T16:20:56.452Z"
+  "cards": [
+    {
+      "id": "9gd1hu",
+      "front": "la moraleja",
+      "back": "la moralité"
+    }
+  ],
+  "updatedAt": "2026-12-05T16:57:51.147Z"
 }
