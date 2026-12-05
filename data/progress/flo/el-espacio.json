@@ -1,6 +1,6 @@
 {
   "listId": "el-espacio",
-  "updatedAt": "2026-12-05T17:17:16.766Z",
+  "updatedAt": "2026-12-05T17:17:34.777Z",
   "items": {
     "elbw0b:b2f": {
       "box": 2,
@@ -235,19 +235,19 @@
       "level": 1
     },
     "jin0td:b2f": {
-      "box": 1,
-      "due": "2026-12-06",
-      "seen": 1,
+      "box": 2,
+      "due": "2026-12-08",
+      "seen": 2,
       "lapses": 1,
-      "lastSeen": "2026-12-05T17:16:45.249Z",
+      "lastSeen": "2026-12-05T17:17:19.714Z",
       "level": 1
     },
     "zfdmg9:b2f": {
-      "box": 1,
-      "due": "2026-12-06",
-      "seen": 1,
+      "box": 2,
+      "due": "2026-12-08",
+      "seen": 2,
       "lapses": 1,
-      "lastSeen": "2026-12-05T17:16:53.041Z",
+      "lastSeen": "2026-12-05T17:17:29.319Z",
       "level": 1
     },
     "8ru3m0:b2f": {
@@ -256,6 +256,22 @@
       "seen": 1,
       "lapses": 0,
       "lastSeen": "2026-12-05T17:16:55.001Z",
+      "level": 1
+    },
+    "undwjn:b2f": {
+      "box": 1,
+      "due": "2026-12-05",
+      "seen": 0,
+      "lapses": 0,
+      "lastSeen": null,
+      "level": 1
+    },
+    "yf3wiq:b2f": {
+      "box": 1,
+      "due": "2026-12-05",
+      "seen": 0,
+      "lapses": 0,
+      "lastSeen": null,
       "level": 1
     }
   }
