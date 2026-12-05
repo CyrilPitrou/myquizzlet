@@ -207,7 +207,32 @@
       "id": "77xfdx",
       "front": "el valor",
       "back": "le courage"
+    },
+    {
+      "id": "keq30f",
+      "front": "el orgullo",
+      "back": "l'orgueil"
+    },
+    {
+      "id": "qklu88",
+      "front": "ambicioso",
+      "back": "ambitieux"
+    },
+    {
+      "id": "0fokm5",
+      "front": "el interés",
+      "back": "l'interêt"
+    },
+    {
+      "id": "mk0a70",
+      "front": "orgulloso",
+      "back": "orgueilleux"
+    },
+    {
+      "id": "urv778",
+      "front": "la vanidad",
+      "back": "la vanité"
     }
   ],
-  "updatedAt": "2026-12-05T17:07:06.946Z"
+  "updatedAt": "2026-12-05T17:08:11.268Z"
 }
