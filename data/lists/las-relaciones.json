@@ -267,7 +267,17 @@
       "id": "52zzgh",
       "front": "violento",
       "back": "violent"
+    },
+    {
+      "id": "c2cp2h",
+      "front": "pegar",
+      "back": "tapper"
+    },
+    {
+      "id": "j57mwq",
+      "front": "golpear",
+      "back": "frapper"
     }
   ],
-  "updatedAt": "2026-12-05T15:44:55.785Z"
+  "updatedAt": "2026-12-05T15:45:17.701Z"
 }
