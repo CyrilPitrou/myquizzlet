@@ -1,6 +1,6 @@
 {
   "listId": "el-espacio",
-  "updatedAt": "2026-12-05T17:17:34.777Z",
+  "updatedAt": "2026-12-05T17:17:40.687Z",
   "items": {
     "elbw0b:b2f": {
       "box": 2,
@@ -267,6 +267,14 @@
       "level": 1
     },
     "yf3wiq:b2f": {
+      "box": 1,
+      "due": "2026-12-05",
+      "seen": 0,
+      "lapses": 0,
+      "lastSeen": null,
+      "level": 1
+    },
+    "87ixeg:b2f": {
       "box": 1,
       "due": "2026-12-05",
       "seen": 0,
