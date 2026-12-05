@@ -182,7 +182,12 @@
       "id": "qjdbol",
       "front": "autorizar",
       "back": "autoriser"
+    },
+    {
+      "id": "vnb8go",
+      "front": "afirmar",
+      "back": "affirmer"
     }
   ],
-  "updatedAt": "2026-12-05T15:41:17.406Z"
+  "updatedAt": "2026-12-05T15:41:38.105Z"
 }
