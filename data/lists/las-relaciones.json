@@ -277,7 +277,12 @@
       "id": "j57mwq",
       "front": "golpear",
       "back": "frapper"
+    },
+    {
+      "id": "oq25s0",
+      "front": "el golpe",
+      "back": "le coup"
     }
   ],
-  "updatedAt": "2026-12-05T15:45:17.701Z"
+  "updatedAt": "2026-12-05T15:45:21.875Z"
 }
