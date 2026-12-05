@@ -1,13 +1,13 @@
 {
   "listId": "el-espacio",
-  "updatedAt": "2026-12-05T17:12:46.615Z",
+  "updatedAt": "2026-12-05T17:12:54.761Z",
   "items": {
     "elbw0b:b2f": {
-      "box": 1,
-      "due": "2026-12-06",
-      "seen": 1,
+      "box": 2,
+      "due": "2026-12-08",
+      "seen": 2,
       "lapses": 1,
-      "lastSeen": "2026-12-05T17:11:46.486Z",
+      "lastSeen": "2026-12-05T17:12:54.761Z",
       "level": 1
     },
     "rc2ugt:b2f": {
@@ -64,7 +64,7 @@
       "seen": 1,
       "lapses": 1,
       "lastSeen": "2026-12-05T17:12:28.699Z",
-      "level": 0
+      "level": 1
     }
   }
 }
