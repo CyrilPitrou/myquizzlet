@@ -192,7 +192,17 @@
       "id": "23xhtl",
       "front": "apostar (a que)",
       "back": "parier (que)"
+    },
+    {
+      "id": "6est6k",
+      "front": "la apuesta",
+      "back": "le pari"
+    },
+    {
+      "id": "npzd4x",
+      "front": "confirmar",
+      "back": "confirmer"
     }
   ],
-  "updatedAt": "2026-12-05T15:41:52.574Z"
+  "updatedAt": "2026-12-05T15:42:10.005Z"
 }
