@@ -1,6 +1,6 @@
 {
   "listId": "las-relaciones",
-  "updatedAt": "2026-12-05T17:19:25.893Z",
+  "updatedAt": "2026-12-05T17:19:38.687Z",
   "items": {
     "snngw0:b2f": {
       "box": 2,
@@ -64,7 +64,7 @@
       "seen": 1,
       "lapses": 1,
       "lastSeen": "2026-12-05T17:19:22.812Z",
-      "level": 0
+      "level": 1
     }
   }
 }
