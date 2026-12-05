@@ -22,7 +22,27 @@
       "id": "1pczlp",
       "front": "honrado, honesto",
       "back": "honnête"
+    },
+    {
+      "id": "z3b0dw",
+      "front": "el deber",
+      "back": "le devoir"
+    },
+    {
+      "id": "2mgiqt",
+      "front": "malo",
+      "back": "méchant"
+    },
+    {
+      "id": "863m7w",
+      "front": "el bien",
+      "back": "le bien"
+    },
+    {
+      "id": "0f1k3v",
+      "front": "el mal",
+      "back": "le mal"
     }
   ],
-  "updatedAt": "2026-12-05T16:58:27.631Z"
+  "updatedAt": "2026-12-05T16:59:08.138Z"
 }
