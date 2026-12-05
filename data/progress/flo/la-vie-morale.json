@@ -1,8 +1,64 @@
 {
   "listId": "la-vie-morale",
-  "updatedAt": "2026-12-05T17:35:04.049Z",
+  "updatedAt": "2026-12-05T17:35:30.263Z",
   "items": {
     "urv778:b2f": {
+      "box": 2,
+      "due": "2026-12-08",
+      "seen": 1,
+      "lapses": 0,
+      "lastSeen": "2026-12-05T17:35:24.300Z",
+      "level": 1
+    },
+    "loiri3:b2f": {
+      "box": 2,
+      "due": "2026-12-08",
+      "seen": 1,
+      "lapses": 0,
+      "lastSeen": "2026-12-05T17:35:27.420Z",
+      "level": 1
+    },
+    "9gd1hu:b2f": {
+      "box": 2,
+      "due": "2026-12-08",
+      "seen": 1,
+      "lapses": 0,
+      "lastSeen": "2026-12-05T17:35:30.263Z",
+      "level": 1
+    },
+    "02manv:b2f": {
+      "box": 1,
+      "due": "2026-12-05",
+      "seen": 0,
+      "lapses": 0,
+      "lastSeen": null,
+      "level": 1
+    },
+    "zu10jq:b2f": {
+      "box": 1,
+      "due": "2026-12-05",
+      "seen": 0,
+      "lapses": 0,
+      "lastSeen": null,
+      "level": 1
+    },
+    "t52yxd:b2f": {
+      "box": 1,
+      "due": "2026-12-05",
+      "seen": 0,
+      "lapses": 0,
+      "lastSeen": null,
+      "level": 1
+    },
+    "4e7fsk:b2f": {
+      "box": 1,
+      "due": "2026-12-05",
+      "seen": 0,
+      "lapses": 0,
+      "lastSeen": null,
+      "level": 1
+    },
+    "7looy7:b2f": {
       "box": 1,
       "due": "2026-12-05",
       "seen": 0,
