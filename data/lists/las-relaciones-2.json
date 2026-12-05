@@ -12,7 +12,17 @@
       "id": "pgb9gy",
       "front": "la herida",
       "back": "la blessure"
+    },
+    {
+      "id": "ntz7ey",
+      "front": "la venganza",
+      "back": "la vengeance"
+    },
+    {
+      "id": "x9a52q",
+      "front": "vengarse",
+      "back": "se venger"
     }
   ],
-  "updatedAt": "2026-12-05T15:49:29.727Z"
+  "updatedAt": "2026-12-05T15:49:48.731Z"
 }
