@@ -107,7 +107,17 @@
       "id": "kxa5iu",
       "front": "prohibir",
       "back": "interdire"
+    },
+    {
+      "id": "7lh8ei",
+      "front": "controlar",
+      "back": "controler"
+    },
+    {
+      "id": "xtrets",
+      "front": "vigilar",
+      "back": "surveiller"
     }
   ],
-  "updatedAt": "2026-12-05T15:54:22.172Z"
+  "updatedAt": "2026-12-05T15:54:39.067Z"
 }
