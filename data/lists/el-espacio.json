@@ -1,7 +1,7 @@
 {
   "id": "el-espacio",
   "name": "El espacio",
-  "folder": null,
+  "folder": "Espagnol",
   "frontLabel": null,
   "backLabel": null,
   "frontLang": null,
@@ -199,5 +199,5 @@
       "back": "le triangle"
     }
   ],
-  "updatedAt": "2026-12-03T18:33:13.662Z"
+  "updatedAt": "2026-12-05T15:49:09.279Z"
 }
