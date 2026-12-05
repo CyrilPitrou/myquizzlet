@@ -32,7 +32,17 @@
       "id": "xac8uz",
       "front": "traicionar",
       "back": "trahir"
+    },
+    {
+      "id": "bshadi",
+      "front": "el traidor",
+      "back": "le traitre"
+    },
+    {
+      "id": "yfevni",
+      "front": "leal",
+      "back": "loyal"
     }
   ],
-  "updatedAt": "2026-12-05T15:50:12.275Z"
+  "updatedAt": "2026-12-05T15:50:24.636Z"
 }
