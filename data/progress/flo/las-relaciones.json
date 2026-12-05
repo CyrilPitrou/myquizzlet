@@ -1,6 +1,6 @@
 {
   "listId": "las-relaciones",
-  "updatedAt": "2026-12-05T17:23:38.376Z",
+  "updatedAt": "2026-12-05T17:24:49.833Z",
   "items": {
     "snngw0:b2f": {
       "box": 2,
@@ -203,20 +203,20 @@
       "level": 1
     },
     "oq25s0:b2f": {
-      "box": 1,
-      "due": "2026-12-05",
-      "seen": 0,
+      "box": 2,
+      "due": "2026-12-08",
+      "seen": 1,
       "lapses": 0,
-      "lastSeen": null,
+      "lastSeen": "2026-12-05T17:24:42.868Z",
       "level": 1
     },
     "z3q1z7:b2f": {
       "box": 1,
-      "due": "2026-12-05",
-      "seen": 0,
-      "lapses": 0,
-      "lastSeen": null,
-      "level": 1
+      "due": "2026-12-06",
+      "seen": 1,
+      "lapses": 1,
+      "lastSeen": "2026-12-05T17:24:49.833Z",
+      "level": 0
     },
     "ucjids:b2f": {
       "box": 1,
