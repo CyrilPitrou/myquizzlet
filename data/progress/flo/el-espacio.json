@@ -1,6 +1,6 @@
 {
   "listId": "el-espacio",
-  "updatedAt": "2026-12-05T17:17:40.687Z",
+  "updatedAt": "2026-12-05T17:17:48.563Z",
   "items": {
     "elbw0b:b2f": {
       "box": 2,
@@ -275,6 +275,30 @@
       "level": 1
     },
     "87ixeg:b2f": {
+      "box": 1,
+      "due": "2026-12-05",
+      "seen": 0,
+      "lapses": 0,
+      "lastSeen": null,
+      "level": 1
+    },
+    "hp1l2v:b2f": {
+      "box": 1,
+      "due": "2026-12-05",
+      "seen": 0,
+      "lapses": 0,
+      "lastSeen": null,
+      "level": 1
+    },
+    "8guzev:b2f": {
+      "box": 1,
+      "due": "2026-12-05",
+      "seen": 0,
+      "lapses": 0,
+      "lastSeen": null,
+      "level": 1
+    },
+    "ljzeuw:b2f": {
       "box": 1,
       "due": "2026-12-05",
       "seen": 0,
