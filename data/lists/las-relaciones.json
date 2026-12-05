@@ -252,7 +252,17 @@
       "id": "73yu60",
       "front": "el enemigo",
       "back": "l'ennemi"
+    },
+    {
+      "id": "5i12l6",
+      "front": "amenazar",
+      "back": "menaçer"
+    },
+    {
+      "id": "vj4xec",
+      "front": "maltratar",
+      "back": "maltraiter"
     }
   ],
-  "updatedAt": "2026-12-05T15:44:33.625Z"
+  "updatedAt": "2026-12-05T15:44:49.396Z"
 }
