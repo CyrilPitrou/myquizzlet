@@ -132,7 +132,17 @@
       "id": "8pljii",
       "front": "la verdad",
       "back": "la vérité"
+    },
+    {
+      "id": "fugm71",
+      "front": "la mentira",
+      "back": "le mensonge"
+    },
+    {
+      "id": "3cnsju",
+      "front": "verosímil",
+      "back": "vraisemblable"
     }
   ],
-  "updatedAt": "2026-12-05T17:03:08.914Z"
+  "updatedAt": "2026-12-05T17:03:38.161Z"
 }
