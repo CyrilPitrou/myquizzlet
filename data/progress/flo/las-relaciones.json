@@ -1,6 +1,6 @@
 {
   "listId": "las-relaciones",
-  "updatedAt": "2026-12-05T17:26:23.936Z",
+  "updatedAt": "2026-12-05T17:26:43.296Z",
   "items": {
     "snngw0:b2f": {
       "box": 2,
@@ -283,11 +283,11 @@
       "level": 1
     },
     "c2cp2h:b2f": {
-      "box": 1,
-      "due": "2026-12-05",
-      "seen": 0,
-      "lapses": 0,
-      "lastSeen": null,
+      "box": 2,
+      "due": "2026-12-08",
+      "seen": 2,
+      "lapses": 1,
+      "lastSeen": "2026-12-05T17:26:38.513Z",
       "level": 1
     },
     "p33c1x:b2f": {
@@ -307,6 +307,22 @@
       "level": 1
     },
     "0t1hns:b2f": {
+      "box": 2,
+      "due": "2026-12-08",
+      "seen": 1,
+      "lapses": 0,
+      "lastSeen": "2026-12-05T17:26:26.417Z",
+      "level": 1
+    },
+    "1j0cd3:b2f": {
+      "box": 2,
+      "due": "2026-12-08",
+      "seen": 1,
+      "lapses": 0,
+      "lastSeen": "2026-12-05T17:26:28.284Z",
+      "level": 1
+    },
+    "dmr73s:b2f": {
       "box": 1,
       "due": "2026-12-05",
       "seen": 0,
@@ -314,7 +330,7 @@
       "lastSeen": null,
       "level": 1
     },
-    "1j0cd3:b2f": {
+    "5i12l6:b2f": {
       "box": 1,
       "due": "2026-12-05",
       "seen": 0,
