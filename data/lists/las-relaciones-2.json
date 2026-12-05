@@ -7,6 +7,12 @@
   "frontLang": null,
   "backLang": null,
   "createdAt": "2026-12-05",
-  "cards": [],
-  "updatedAt": "2026-12-05T15:48:25.031Z"
+  "cards": [
+    {
+      "id": "pgb9gy",
+      "front": "la herida",
+      "back": "la blessure"
+    }
+  ],
+  "updatedAt": "2026-12-05T15:49:29.727Z"
 }
