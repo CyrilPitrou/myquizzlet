@@ -202,7 +202,12 @@
       "id": "npzd4x",
       "front": "confirmar",
       "back": "confirmer"
+    },
+    {
+      "id": "c36uqh",
+      "front": "incluir",
+      "back": "inclure"
     }
   ],
-  "updatedAt": "2026-12-05T15:42:10.005Z"
+  "updatedAt": "2026-12-05T15:42:15.966Z"
 }
