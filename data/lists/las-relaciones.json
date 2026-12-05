@@ -207,7 +207,12 @@
       "id": "c36uqh",
       "front": "incluir",
       "back": "inclure"
+    },
+    {
+      "id": "7q37e5",
+      "front": "excluir",
+      "back": "excluir"
     }
   ],
-  "updatedAt": "2026-12-05T15:42:15.966Z"
+  "updatedAt": "2026-12-05T15:42:22.521Z"
 }
