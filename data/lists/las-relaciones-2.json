@@ -132,7 +132,17 @@
       "id": "5g7j5b",
       "front": "reprochar",
       "back": "reprocher"
+    },
+    {
+      "id": "cf41t2",
+      "front": "ofender",
+      "back": "offenser"
+    },
+    {
+      "id": "bctx2j",
+      "front": "picar, viejar",
+      "back": "vexer"
     }
   ],
-  "updatedAt": "2026-12-05T15:54:59.511Z"
+  "updatedAt": "2026-12-05T15:55:23.455Z"
 }
