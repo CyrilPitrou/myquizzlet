@@ -1,6 +1,6 @@
 {
   "listId": "la-vie-morale",
-  "updatedAt": "2026-12-05T17:39:34.183Z",
+  "updatedAt": "2026-12-05T17:39:43.019Z",
   "items": {
     "urv778:b2f": {
       "box": 2,
@@ -323,6 +323,38 @@
       "level": 1
     },
     "mk0a70:b2f": {
+      "box": 1,
+      "due": "2026-12-05",
+      "seen": 0,
+      "lapses": 0,
+      "lastSeen": null,
+      "level": 1
+    },
+    "9u4oak:b2f": {
+      "box": 1,
+      "due": "2026-12-05",
+      "seen": 0,
+      "lapses": 0,
+      "lastSeen": null,
+      "level": 1
+    },
+    "0rybyf:b2f": {
+      "box": 1,
+      "due": "2026-12-05",
+      "seen": 0,
+      "lapses": 0,
+      "lastSeen": null,
+      "level": 1
+    },
+    "phogxu:b2f": {
+      "box": 1,
+      "due": "2026-12-05",
+      "seen": 0,
+      "lapses": 0,
+      "lastSeen": null,
+      "level": 1
+    },
+    "c1efr1:b2f": {
       "box": 1,
       "due": "2026-12-05",
       "seen": 0,
