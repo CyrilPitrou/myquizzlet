@@ -127,7 +127,12 @@
       "id": "c78glg",
       "front": "insultar",
       "back": "insulter"
+    },
+    {
+      "id": "5g7j5b",
+      "front": "reprochar",
+      "back": "reprocher"
     }
   ],
-  "updatedAt": "2026-12-05T15:54:50.460Z"
+  "updatedAt": "2026-12-05T15:54:59.511Z"
 }
