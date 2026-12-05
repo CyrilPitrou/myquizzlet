@@ -1,6 +1,6 @@
 {
   "listId": "las-relaciones-2",
-  "updatedAt": "2026-12-05T17:34:49.891Z",
+  "updatedAt": "2026-12-05T17:34:54.314Z",
   "items": {
     "xac8uz:b2f": {
       "box": 2,
@@ -283,12 +283,12 @@
       "level": 1
     },
     "5g7j5b:b2f": {
-      "box": 1,
-      "due": "2026-12-06",
-      "seen": 1,
+      "box": 2,
+      "due": "2026-12-08",
+      "seen": 2,
       "lapses": 1,
-      "lastSeen": "2026-12-05T17:34:49.891Z",
-      "level": 0
+      "lastSeen": "2026-12-05T17:34:54.314Z",
+      "level": 1
     }
   }
 }
