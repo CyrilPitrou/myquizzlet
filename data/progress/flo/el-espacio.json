@@ -1,6 +1,6 @@
 {
   "listId": "el-espacio",
-  "updatedAt": "2026-12-05T17:16:14.172Z",
+  "updatedAt": "2026-12-05T17:17:16.766Z",
   "items": {
     "elbw0b:b2f": {
       "box": 2,
@@ -195,51 +195,67 @@
       "level": 1
     },
     "o4lgrd:b2f": {
-      "box": 1,
-      "due": "2026-12-05",
-      "seen": 0,
+      "box": 2,
+      "due": "2026-12-08",
+      "seen": 1,
       "lapses": 0,
-      "lastSeen": null,
+      "lastSeen": "2026-12-05T17:16:23.458Z",
       "level": 1
     },
     "8bvaug:b2f": {
-      "box": 1,
-      "due": "2026-12-05",
-      "seen": 0,
+      "box": 2,
+      "due": "2026-12-08",
+      "seen": 1,
       "lapses": 0,
-      "lastSeen": null,
+      "lastSeen": "2026-12-05T17:16:25.626Z",
       "level": 1
     },
     "wxldri:b2f": {
-      "box": 1,
-      "due": "2026-12-05",
-      "seen": 0,
+      "box": 2,
+      "due": "2026-12-08",
+      "seen": 1,
       "lapses": 0,
-      "lastSeen": null,
+      "lastSeen": "2026-12-05T17:16:30.664Z",
       "level": 1
     },
     "y1nllu:b2f": {
-      "box": 1,
-      "due": "2026-12-05",
-      "seen": 0,
-      "lapses": 0,
-      "lastSeen": null,
+      "box": 2,
+      "due": "2026-12-08",
+      "seen": 2,
+      "lapses": 1,
+      "lastSeen": "2026-12-05T17:17:16.766Z",
       "level": 1
     },
     "aprs2g:b2f": {
-      "box": 1,
-      "due": "2026-12-05",
-      "seen": 0,
+      "box": 2,
+      "due": "2026-12-08",
+      "seen": 1,
       "lapses": 0,
-      "lastSeen": null,
+      "lastSeen": "2026-12-05T17:16:40.931Z",
       "level": 1
     },
     "jin0td:b2f": {
       "box": 1,
-      "due": "2026-12-05",
-      "seen": 0,
+      "due": "2026-12-06",
+      "seen": 1,
+      "lapses": 1,
+      "lastSeen": "2026-12-05T17:16:45.249Z",
+      "level": 1
+    },
+    "zfdmg9:b2f": {
+      "box": 1,
+      "due": "2026-12-06",
+      "seen": 1,
+      "lapses": 1,
+      "lastSeen": "2026-12-05T17:16:53.041Z",
+      "level": 1
+    },
+    "8ru3m0:b2f": {
+      "box": 2,
+      "due": "2026-12-08",
+      "seen": 1,
       "lapses": 0,
-      "lastSeen": null,
+      "lastSeen": "2026-12-05T17:16:55.001Z",
       "level": 1
     }
   }
