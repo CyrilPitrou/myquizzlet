@@ -1,7 +1,7 @@
 {
   "id": "las-relaciones",
   "name": "Las relaciones",
-  "folder": null,
+  "folder": "Espagnol",
   "frontLabel": null,
   "backLabel": null,
   "frontLang": null,
@@ -299,5 +299,5 @@
       "back": "blesser"
     }
   ],
-  "updatedAt": "2026-12-05T15:45:50.071Z"
+  "updatedAt": "2026-12-05T15:48:48.391Z"
 }
